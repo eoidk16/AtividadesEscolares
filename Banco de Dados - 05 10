@@ -1,0 +1,123 @@
+Professor, eu acredito que ter criado esse repositório por si só já conta como esta
+atividade, de ante-mão gostaria de avisar que perdi o acesso à minha conta antiga,
+então estou usando minha outra conta que normalmente utilizo para guardar meus projetos
+como meio de entregar atividades atrasadas.
+
+
+
+
+PROPOSTA DA ATIVIDADE NA LINHA 25
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Como publicar seu site no GitHub Pages
+Data de conclusão 5 de outubro de 2026 às 18:40
+•
+Vários envios permitidos
+•
+Fecha 5 de outubro de 2026 às 18:40
+Instruções
+Objetivo
+Aprender a publicar um site na internet utilizando o GitHub Pages, aplicando os conhecimentos adquiridos durante o desenvolvimento do projeto.
+
+Orientações
+Assista ao vídeo:
+
+Como colocar seu SITE no AR de GRAÇA com o GitHub Pages – YouTube
+
+https://www.youtube.com/watch?v=q3vsAtijvgA
+
+Após assistir ao vídeo, siga as instruções apresentadas para publicar individualmente o seu site no GitHub Pages.
+
+Tarefas
+Acesse ou crie sua conta no GitHub.
+
+Crie um repositório para armazenar os arquivos do seu site.
+
+Envie para o repositório todos os arquivos necessários para o funcionamento do projeto, como:
+
+index.html;
+
+arquivos CSS;
+
+arquivos JavaScript, caso utilizados;
+
+imagens e demais arquivos utilizados pelo site.
+
+Verifique se o arquivo index.html está configurado corretamente como página inicial.
+
+Ative o GitHub Pages, seguindo as orientações apresentadas no vídeo.
+
+Acesse o endereço gerado pelo GitHub Pages e teste seu site.
+
+Caso encontre problemas, faça as correções necessárias e atualize os arquivos no GitHub.
+
+Atenção – Segurança
+Nunca coloque senhas, tokens, chaves de API ou outras informações confidenciais diretamente no código ou no repositório do GitHub.
+
+Antes de enviar os arquivos para o GitHub, revise o código e verifique se não há:
+
+senhas de usuários;
+
+senhas de banco de dados;
+
+tokens de acesso;
+
+chaves de API;
+
+dados pessoais ou informações confidenciais.
+
+Lembre-se: um repositório público pode ser acessado por outras pessoas. Mesmo que uma informação seja removida posteriormente, ela pode ter sido copiada ou registrada anteriormente.
+
+Para esta atividade, utilize apenas informações de teste ou dados fictícios quando for necessário inserir credenciais ou dados sensíveis.
+
+Entrega
+A atividade deverá ser realizada e entregue individualmente no Teams.
+
+Envie:
+
+Link do seu repositório no GitHub;
+
+Link do seu site publicado no GitHub Pages;
+
+Uma captura de tela do seu site funcionando no navegador.
+
+Antes de entregar, confira
+Meu repositório está acessível.
+
+O arquivo index.html está presente.
+
+O site abre pelo link do GitHub Pages.
+
+As imagens aparecem corretamente.
+
+O CSS está funcionando.
+
+Os arquivos JavaScript funcionam, caso utilizados.
+
+Os links e botões funcionam corretamente.
+
+Não coloquei senhas ou outras informações confidenciais no código.
+
+Enviei o link do repositório.
+
+Enviei o link do site publicado.
+
+Anexei uma captura de tela do site funcionando.
+
+Resultado esperado
+Ao finalizar a atividade, você deverá ter seu próprio site publicado na internet, podendo acessá-lo por meio de um endereço do GitHub Pages.
+
+Atenção: o site publicado deve ser o projeto que você está desenvolvendo durante as aulas. Não é necessário criar um novo projeto exclusivamente para esta atividade.
